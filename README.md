@@ -6,19 +6,18 @@
 </p>
 
 <p align="center">
-  <strong>Cloud Security Architect | Azure & DevSecOps | .NET Engineer | Ethical Hacker</strong><br/>
-  🌍 Based in Moldova | 🚀 Building secure systems & cloud automation
+  <strong>I dont know yet what i want to be</strong><br/>
+  🌍 Based in Moldova | 🚀 Building secure systems & AI integrations
 </p>
 
 ---
 
 ## 🛡️ About Me
 
-I’m a Cloud Security Architect with a passion for **.NET**, **Azure**, and making infrastructure **secure by design**.  
-I love automating security pipelines, designing resilient systems, and learning new ways to break & fix things.
+I love cyber security
 
 ```txt
-if (you.needHelpWith("DevSecOps" || "Azure" || ".NET Security")) {
+if (you.needHelpWith("Cyber" || "AI" || "NodeJS")) {
     reachOutTo(me);
 }
 ```
@@ -36,7 +35,7 @@ More active on work profile, hope one day will complete this README.
   <img src="https://img.shields.io/badge/AZ--900-Azure_Fundamentals-blue?style=for-the-badge&logo=microsoftazure" />
 </p>
 
-> 🎯 Currently working toward: **OSCP**, **AZ-500**, and **AZ-400**
+> 🎯 Currently working toward: **OSCP**, and learning LLMs
 
 ---
 
@@ -69,10 +68,10 @@ More active on work profile, hope one day will complete this README.
 
 ## 💡 My 2025 Goals
 
-- ✅ Pass **OSCP** and **AZ-400/AZ-500**
+- ✅ Pass **OSCP**
 - 🛠 Launch my **Minecraft server hosting platform**
 - 🎓 Contribute to **open-source security projects**
-- 🧬 Study **Quantum-Resistant Cryptography**
+- 🧬 Study **Adversial atacks on LLMs**
 
 ---
 
