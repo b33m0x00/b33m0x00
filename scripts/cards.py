@@ -90,9 +90,7 @@ def gql(query, variables):
 
 def github_stats():
     base = gql(
-        """query($u:String!){user(login:$u){createdAt
-             pullRequests{totalCount}
-             repositoriesContributedTo(contributionTypes:[COMMIT,PULL_REQUEST,ISSUE,REPOSITORY]){totalCount}}}""",
+        """query($u:String!){user(login:$u){createdAt}}""",
         {"u": GH_USER},
     )["user"]
 
@@ -131,8 +129,6 @@ def github_stats():
         "last 12 months": sum(c for d, c in days if d >= since),
         "current streak": f"{current} days",
         "longest streak": f"{longest} days",
-        "pull requests": base["pullRequests"]["totalCount"],
-        "contributed to": f'{base["repositoriesContributedTo"]["totalCount"]} repos',
         "_weeks": weeks,
     }
 
