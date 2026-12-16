@@ -1,7 +1,7 @@
 {
   "github": {
-    "contributions": 1695,
-    "last 12 months": 1335,
+    "contributions": 1701,
+    "last 12 months": 1341,
     "current streak": "10 days",
     "longest streak": "12 days",
     "_weeks": [
@@ -56,12 +56,12 @@
       26,
       25,
       63,
-      6
+      12
     ]
   },
   "htb": {
     "rank": "Hacker",
-    "ranking": 981,
+    "ranking": 980,
     "points": 0,
     "user_owns": 32,
     "system_owns": 29,
